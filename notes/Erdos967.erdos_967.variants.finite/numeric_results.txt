@@ -1,0 +1,122 @@
+=== func=G T=100.0 h=0.01 E=1e-09 (E_formula=1.870e-14) M=0.3465735903 margin=1e-06 N=10000
+terms (c,n): [('1/2', 1), ('1/2', 2)]
+tier1 done: points=10002 flagged=11 tier2 subpoints=11000 tier2-failed subintervals=11 max grid gap=0.010000000000005116 (h=0.01) min computed |F| on grid=4.242444e-05  [0.3s]
+tier3 done [0.3s]; uncertified bad leaf intervals=11, merged uncertified regions=11
+  UNCERTIFIED t in [4.5323601418268132474, 4.5323601418274092939]  min|F(centre)|=2.86058e-14
+  UNCERTIFIED t in [13.597080425481146301, 13.597080425481742348]  min|F(centre)|=4.75167e-14
+  UNCERTIFIED t in [22.661800709135484685, 22.661800709136080731]  min|F(centre)|=6.45807e-14
+  UNCERTIFIED t in [31.726520992789821291, 31.726520992790417338]  min|F(centre)|=8.22603e-14
+  UNCERTIFIED t in [40.791241276444150793, 40.791241276444746839]  min|F(centre)|=1.02402e-13
+  UNCERTIFIED t in [49.855961560099083446, 49.855961560099679492]  min|F(centre)|=8.6492e-14
+  UNCERTIFIED t in [58.920681843753420052, 58.920681843754016099]  min|F(centre)|=6.88124e-14
+  UNCERTIFIED t in [67.985402127407756659, 67.985402127408352706]  min|F(centre)|=5.11328e-14
+  UNCERTIFIED t in [77.050122411062100371, 77.050122411062696418]  min|F(centre)|=3.59157e-14
+  UNCERTIFIED t in [86.114842694716429873, 86.114842694717025919]  min|F(centre)|=1.57736e-14
+  UNCERTIFIED t in [95.179562978370773585, 95.179562978371369631]  min|F(centre)|=5.56527e-16
+NOT CERTIFIED
+20 smallest grid minima (distinct, >0.5 apart): t | |F| numpy | |F| at that grid t (50 digits) | refined local min t, |F|
+  t=77.05  num=4.242444e-05  hp=4.242444134e-5  localmin t=77.050122411062 |F|=1.433903067e-28
+  t=95.18  num=1.514602e-04  hp=0.0001514601544  localmin t=95.179562978371 |F|=3.507901623e-28
+  t=58.92  num=2.363090e-04  hp=0.0002363090355  localmin t=58.920681843754 |F|=3.038040426e-28
+  t=40.79  num=4.301936e-04  hp=0.0004301936207  localmin t=40.791241276445 |F|=7.177019749e-30
+  t=22.66  num=6.240782e-04  hp=0.0006240781898  localmin t=22.661800709136 |F|=1.4533266e-28
+  t=4.53  num=8.179627e-04  hp=0.0008179627354  localmin t=4.5323601418272 |F|=6.586684183e-29
+  t=13.6  num=1.011847e-03  hp=0.00101184725  localmin t=13.597080425482 |F|=2.770663437e-28
+  t=31.73  num=1.205732e-03  hp=0.001205731727  localmin t=31.72652099279 |F|=1.369010287e-28
+  t=49.86  num=1.399616e-03  hp=0.001399616159  localmin t=49.855961560099 |F|=1.560865108e-29
+  t=67.99  num=1.593501e-03  hp=0.001593500538  localmin t=67.985402127408 |F|=1.283288781e-28
+  t=86.11  num=1.678349e-03  hp=0.001678349307  localmin t=86.114842694717 |F|=1.584517352e-28
+  t=100.01  num=9.946687e-01  hp=0.994668723  localmin t=100.03 |F|=0.9939300475
+global minimum found (refined, non-rigorous local search): t=40.791241276445 |F|=7.177019749e-30
+total run time 0.4s
+
+=== func=F2 T=10000000.0 h=0.01 E=1e-07 (E_formula=2.620e-09) M=1.1797834334 margin=1e-06 N=1000000000
+terms (c,n): [('1/1', 1), ('1/2', 2), ('1/3', 3), ('1/8', 8), ('1/12', 12)]
+tier1 done: points=1000000002 flagged=25485 tier2 subpoints=25485000 tier2-failed subintervals=27 max grid gap=0.010000001639127731 (h=0.01) min computed |F| on grid=2.109093e-05  [40.0s]
+tier3 done [40.0s]; uncertified bad leaf intervals=0, merged uncertified regions=0
+CERTIFIED (under stated E)
+20 smallest local minima of |F| among the 400 smallest distinct grid values (ranked by refined 50-digit local min; ternary search on +-0.02, non-rigorous). cols: grid t | numpy |F| at grid t | 50-digit |F| at grid t | refined t, |F|
+  grid t=1219599.41  num=2.310385e-04  hp=0.0002310384751  localmin t=1219599.4097944 |F|=1.513446364e-6
+  grid t=9136272.87  num=5.468233e-04  hp=0.0005468236546  localmin t=9136272.8695134 |F|=2.54534174e-6
+  grid t=4681044.0  num=2.109093e-05  hp=2.109115504e-5  localmin t=4681043.9999814 |F|=3.172034383e-6
+  grid t=6697074.05  num=8.493589e-05  hp=8.493567695e-5  localmin t=6697074.0499246 |F|=5.57242474e-6
+  grid t=7120242.82  num=4.829540e-04  hp=0.0004829541452  localmin t=7120242.8195703 |F|=6.19918068e-6
+  grid t=3235629.46  num=2.950245e-04  hp=0.0002950245264  localmin t=3235629.4597376 |F|=7.230602831e-6
+  grid t=796430.64  num=1.674463e-04  hp=0.0001674462896  localmin t=796430.64014872 |F|=1.025837871e-5
+  grid t=2665013.95  num=4.466920e-05  hp=4.466924762e-5  localmin t=2665013.9500383 |F|=1.191561035e-5
+  grid t=8713104.1  num=1.493417e-04  hp=0.0001493415297  localmin t=8713104.0998677 |F|=1.431776701e-5
+  grid t=5104212.77  num=4.192790e-04  hp=0.0004192789553  localmin t=5104212.7696272 |F|=1.494458624e-5
+  grid t=5251659.51  num=3.591941e-04  hp=0.0003591938986  localmin t=5251659.5096807 |F|=1.597376886e-5
+  grid t=8565657.36  num=2.094965e-04  hp=0.0002094967143  localmin t=8565657.3598142 |F|=1.660036429e-5
+  grid t=2812460.69  num=1.049652e-04  hp=0.000104965217  localmin t=2812460.6900919 |F|=1.900419419e-5
+  grid t=648983.9  num=1.089303e-04  hp=0.0001089303173  localmin t=648983.90009517 |F|=2.065830314e-5
+  grid t=3088182.72  num=3.559001e-04  hp=0.0003559000637  localmin t=3088182.719684 |F|=2.369087493e-5
+  grid t=7267689.56  num=4.234648e-04  hp=0.0004234646212  localmin t=7267689.5596238 |F|=2.471605171e-5
+  grid t=6549627.31  num=1.471358e-04  hp=0.0001471357287  localmin t=6549627.309871 |F|=2.534258384e-5
+  grid t=4828490.74  num=4.813454e-05  hp=4.813429824e-5  localmin t=4828490.740035 |F|=2.775089279e-5
+  grid t=8988826.13  num=6.076500e-04  hp=0.0006076499124  localmin t=8988826.1294599 |F|=2.837780924e-5
+  grid t=1367046.15  num=1.733679e-04  hp=0.0001733678643  localmin t=1367046.149848 |F|=2.940011275e-5
+global minimum found (refined, non-rigorous local search): t=1219599.4097944 |F|=1.513446364e-6
+total run time 49.3s
+SANITY (a): max |numpy |F| - 50-digit |F|| over 1000 random t in [0,T] = 9.138e-10  (E=1e-07) -> OK
+
+=== func=F T=100000000.0 h=0.01 E=1e-06 (E_formula=2.297e-08) M=1.0346652690 margin=1e-06 N=10000000000
+terms (c,n): [('1/1', 1), ('1/2', 2), ('1/3', 3), ('1/5', 5)]
+tier1 done: points=10000000002 flagged=121424 tier2 subpoints=121424000 tier2-failed subintervals=173 max grid gap=0.01000000536441803 (h=0.01) min computed |F| on grid=1.751763e-05  [300.9s]
+tier3 done [300.9s]; uncertified bad leaf intervals=0, merged uncertified regions=0
+CERTIFIED (under stated E)
+20 smallest local minima of |F| among the 400 smallest distinct grid values (ranked by refined 50-digit local min; ternary search on +-0.02, non-rigorous). cols: grid t | numpy |F| at grid t | 50-digit |F| at grid t | refined t, |F|
+  grid t=70553568.46  num=2.900808e-05  hp=2.901182068e-5  localmin t=70553568.460029 |F|=4.925209355e-7
+  grid t=16870464.3  num=2.484129e-04  hp=0.000248412668  localmin t=16870464.300252 |F|=8.692734352e-7
+  grid t=50856339.9  num=2.915249e-04  hp=0.0002915242513  localmin t=50856339.900292 |F|=9.406213458e-7
+  grid t=5412014.5  num=1.725019e-04  hp=0.0001725019261  localmin t=5412014.500172 |F|=1.01280541e-6
+  grid t=44429461.57  num=2.291999e-04  hp=0.0002291986197  localmin t=44429461.569771 |F|=1.899771494e-6
+  grid t=35851780.01  num=1.182572e-04  hp=0.0001182567295  localmin t=35851780.00988 |F|=1.910762456e-6
+  grid t=32710038.99  num=1.971966e-04  hp=0.0001971958077  localmin t=32710038.989804 |F|=2.506557728e-6
+  grid t=29536734.23  num=1.808599e-04  hp=0.0001808591534  localmin t=29536734.23018 |F|=3.984850207e-6
+  grid t=15455859.9  num=2.687029e-04  hp=0.0002687025966  localmin t=15455859.900267 |F|=3.992101585e-6
+  grid t=62241102.86  num=1.740140e-04  hp=0.0001740131921  localmin t=62241102.860173 |F|=4.382727574e-6
+  grid t=32677124.89  num=1.443615e-04  hp=0.0001443619494  localmin t=32677124.889856 |F|=6.166932417e-6
+  grid t=27365170.96  num=2.491349e-04  hp=0.0002491354969  localmin t=27365170.959752 |F|=6.531087006e-6
+  grid t=18060544.32  num=8.268676e-05  hp=8.268673124e-5  localmin t=18060544.320083 |F|=7.306520042e-6
+  grid t=37168294.33  num=1.104281e-04  hp=0.00011042916  localmin t=37168294.33011 |F|=7.793721472e-6
+  grid t=47299334.22  num=6.048953e-05  hp=6.049267158e-5  localmin t=47299334.219939 |F|=8.425919796e-6
+  grid t=6942410.64  num=1.352640e-04  hp=0.0001352642336  localmin t=6942410.6401348 |F|=8.541694824e-6
+  grid t=92291167.24  num=1.508430e-04  hp=0.0001508417583  localmin t=92291167.240151 |F|=8.985710306e-6
+  grid t=3451913.09  num=1.385155e-04  hp=0.0001385155409  localmin t=3451913.0901374 |F|=1.016126925e-5
+  grid t=40971878.12  num=1.815249e-04  hp=0.0001815249952  localmin t=40971878.119819 |F|=1.021868855e-5
+  grid t=259065.25  num=2.226036e-04  hp=0.0002226036089  localmin t=259065.2502244 |F|=1.133130084e-5
+global minimum found (refined, non-rigorous local search): t=70553568.460029 |F|=4.925209355e-7
+total run time 308.9s
+SANITY (a): max |numpy |F| - 50-digit |F|| over 1000 random t in [0,T] = 9.554e-09  (E=1e-06) -> OK
+
+=== func=F2 T=100000000.0 h=0.01 E=1e-06 (E_formula=2.620e-08) M=1.1797834334 margin=1e-06 N=10000000000
+terms (c,n): [('1/1', 1), ('1/2', 2), ('1/3', 3), ('1/8', 8), ('1/12', 12)]
+tier1 done: points=10000000002 flagged=255624 tier2 subpoints=255624000 tier2-failed subintervals=356 max grid gap=0.01000000536441803 (h=0.01) min computed |F| on grid=3.770621e-06  [385.9s]
+tier3 done [385.9s]; uncertified bad leaf intervals=0, merged uncertified regions=0
+CERTIFIED (under stated E)
+20 smallest local minima of |F| among the 400 smallest distinct grid values (ranked by refined 50-digit local min; ternary search on +-0.02, non-rigorous). cols: grid t | numpy |F| at grid t | 50-digit |F| at grid t | refined t, |F|
+  grid t=60951211.13  num=1.339833e-04  hp=0.0001339835801  localmin t=60951211.130119 |F|=1.952039226e-7
+  grid t=38505186.59  num=3.770621e-06  hp=3.77230022e-6  localmin t=38505186.590003 |F|=2.88367227e-7
+  grid t=35043742.0  num=2.064202e-04  hp=0.000206422281  localmin t=35043741.999816 |F|=1.370280805e-6
+  grid t=1219599.41  num=2.310385e-04  hp=0.0002310384751  localmin t=1219599.4097944 |F|=1.513446364e-6
+  grid t=78229972.59  num=2.235227e-04  hp=0.0002235198701  localmin t=78229972.589801 |F|=2.090143321e-6
+  grid t=72329329.18  num=2.849090e-05  hp=2.849214016e-5  localmin t=72329329.180025 |F|=2.595395978e-6
+  grid t=27127068.54  num=1.094027e-04  hp=0.0001094036678  localmin t=27127068.540097 |F|=2.688562385e-6
+  grid t=94775353.72  num=1.586329e-04  hp=0.0001586346019  localmin t=94775353.720141 |F|=3.078874182e-6
+  grid t=4681044.0  num=2.109093e-05  hp=2.109115504e-5  localmin t=4681043.9999814 |F|=3.172034383e-6
+  grid t=68867884.59  num=1.818580e-04  hp=0.000181855533  localmin t=68867884.589838 |F|=4.253911926e-6
+  grid t=66851854.54  num=1.179846e-04  hp=0.000117984216  localmin t=66851854.539895 |F|=4.490437927e-6
+  grid t=6697074.05  num=8.493589e-05  hp=8.493567695e-5  localmin t=6697074.0499246 |F|=5.57242474e-6
+  grid t=92759323.67  num=2.225785e-04  hp=0.000222574892  localmin t=92759323.670198 |F|=5.665594351e-6
+  grid t=29143098.59  num=4.586989e-05  hp=4.586954839e-5  localmin t=29143098.59004 |F|=6.05560549e-6
+  grid t=70313299.13  num=9.249050e-05  hp=9.249364061e-5  localmin t=70313299.130082 |F|=6.148762489e-6
+  grid t=33027711.95  num=1.427082e-04  hp=0.0001427056332  localmin t=33027711.949873 |F|=7.374360294e-6
+  grid t=40521216.64  num=6.072821e-05  hp=6.072858415e-5  localmin t=40521216.639946 |F|=8.456383143e-6
+  grid t=58935181.08  num=1.980741e-04  hp=0.0001980743722  localmin t=58935181.080176 |F|=8.549555857e-6
+  grid t=62967241.18  num=7.065144e-05  hp=7.065274737e-5  localmin t=62967241.180062 |F|=8.939080548e-6
+  grid t=36489156.54  num=6.826856e-05  hp=6.826847248e-5  localmin t=36489156.54006 |F|=9.032234443e-6
+global minimum found (refined, non-rigorous local search): t=60951211.130119 |F|=1.952039226e-7
+total run time 395.0s
+SANITY (a): max |numpy |F| - 50-digit |F|| over 1000 random t in [0,T] = 7.336e-09  (E=1e-06) -> OK
+
