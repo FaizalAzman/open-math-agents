@@ -1,0 +1,15 @@
+settings: degree <= 16, |coeff| <= 1000000, 300 digits
+control cos(2pi/7)                 RELATION [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 4, -4, -8]   |poly(c)| at 600 digits = 2.1775e-603   0.0s
+control cos(2pi/11)                RELATION [0, 0, 0, -1, -6, 11, 26, -5, -6, -5, -6, -4, 0, -16, -32, 0, 0]   |poly(c)| at 600 digits = 7.2466e-600   0.9s
+control cos(1)                     no relation (degree <= 16, |coeff| <= 1000000)   5.9s
+cos(2 pi log 3 / log 2)            no relation (degree <= 16, |coeff| <= 1000000)   6.0s
+cos(2 pi log 2 / log 3)            no relation (degree <= 16, |coeff| <= 1000000)   5.9s
+cos(2 pi log 5 / log 2)            no relation (degree <= 16, |coeff| <= 1000000)   5.8s
+cos(2 pi log 2 / log 5)            no relation (degree <= 16, |coeff| <= 1000000)   6.1s
+cos(2 pi log 5 / log 3)            no relation (degree <= 16, |coeff| <= 1000000)   5.8s
+cos(2 pi log 3 / log 5)            no relation (degree <= 16, |coeff| <= 1000000)   5.7s
+cos(2 pi log 7 / log 2)            no relation (degree <= 16, |coeff| <= 1000000)   5.6s
+cos(2 pi log 2 / log 7)            no relation (degree <= 16, |coeff| <= 1000000)   5.8s
+cos(2 pi log 7 / log 3)            no relation (degree <= 16, |coeff| <= 1000000)   5.4s
+cos(2 pi log 3 / log 7)            no relation (degree <= 16, |coeff| <= 1000000)   6.1s
+simplest exit 0
