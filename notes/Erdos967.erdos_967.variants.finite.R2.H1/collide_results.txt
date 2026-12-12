@@ -1,0 +1,57 @@
+fields d = [1, 2, 3, 5, 6, 7, 10, 11, 13, 15, 19, 23]  norm bound X = 20000  |t| <= 200.0
+number of candidates alpha (distinct): 134821
+
+pair p=2 q=3 : 5949240 values on the p side, 9429442 on the q side
+  near coincidences |t_p - t_q| < delta : observed / expected if random (N1*N2*delta/T)
+    delta=1e-06 :   274168 /   280490.1   ratio 0.977
+    delta=1e-07 :    27904 /    28049.0   ratio 0.995
+    delta=1e-08 :     2798 /     2804.9   ratio 0.998
+    delta=1e-09 :      270 /      280.5   ratio 0.963
+    delta=1e-10 :       18 /       28.0   ratio 0.642
+  closest 8, recomputed with 60 digits (gap must be nonzero):
+    t=-46.3091305769784  gap=1.49036e-11   alpha: d=15 z=(-113,19) m=-5 ; beta: d=11 z=(-98,17) n=-8
+    t=46.3091305769784  gap=1.49036e-11   alpha: d=15 z=(94,19) m=5 ; beta: d=11 z=(81,17) n=8
+    t=162.717191041942  gap=4.11842e-11   alpha: d=11 z=(-111,10) m=18 ; beta: d=11 z=(-17,70) n=28
+    t=-162.717191041942  gap=4.11842e-11   alpha: d=11 z=(101,10) m=-18 ; beta: d=11 z=(-53,70) n=-28
+    t=184.813357730684  gap=4.72804e-11   alpha: d=1 z=(48,131) m=20 ; beta: d=19 z=(44,47) n=32
+    t=-184.813357730684  gap=4.72804e-11   alpha: d=1 z=(-48,131) m=-20 ; beta: d=19 z=(-91,47) n=-32
+    t=-147.387071891048  gap=5.23037e-11   alpha: d=3 z=(-154,117) m=-16 ; beta: d=11 z=(68,49) n=-26
+    t=147.387071891048  gap=5.23037e-11   alpha: d=3 z=(37,117) m=16 ; beta: d=11 z=(-117,49) n=26
+  expected smallest gap if random: about 3.57e-12
+
+pair p=2 q=5 : 5949240 values on the p side, 13813756 on the q side
+  near coincidences |t_p - t_q| < delta : observed / expected if random (N1*N2*delta/T)
+    delta=1e-06 :   399552 /   410906.7   ratio 0.972
+    delta=1e-07 :    40534 /    41090.7   ratio 0.986
+    delta=1e-08 :     4012 /     4109.1   ratio 0.976
+    delta=1e-09 :      426 /      410.9   ratio 1.037
+    delta=1e-10 :       40 /       41.1   ratio 0.973
+  closest 8, recomputed with 60 digits (gap must be nonzero):
+    t=-54.1982109097513  gap=1.7129e-11   alpha: d=3 z=(101,8) m=-6 ; beta: d=5 z=(29,5) n=-14
+    t=54.1982109097513  gap=1.7129e-11   alpha: d=3 z=(-109,8) m=6 ; beta: d=5 z=(-29,5) n=14
+    t=165.188373531966  gap=2.9099e-11   alpha: d=1 z=(45,38) m=18 ; beta: d=23 z=(34,31) n=42
+    t=-165.188373531966  gap=2.9099e-11   alpha: d=1 z=(-45,38) m=-18 ; beta: d=23 z=(-65,31) n=-42
+    t=100.15340595273  gap=3.27271e-11   alpha: d=5 z=(29,2) m=11 ; beta: d=11 z=(-103,75) n=26
+    t=-100.15340595273  gap=3.27271e-11   alpha: d=5 z=(-29,2) m=-11 ; beta: d=11 z=(28,75) n=-26
+    t=59.9660885410706  gap=3.45918e-11   alpha: d=11 z=(-79,70) m=7 ; beta: d=13 z=(22,13) n=15
+    t=-59.9660885410706  gap=3.45918e-11   alpha: d=11 z=(9,70) m=-7 ; beta: d=13 z=(-22,13) n=-15
+  expected smallest gap if random: about 2.43e-12
+
+pair p=3 q=5 : 9429442 values on the p side, 13813756 on the q side
+  near coincidences |t_p - t_q| < delta : observed / expected if random (N1*N2*delta/T)
+    delta=1e-06 :   633734 /   651280.1   ratio 0.973
+    delta=1e-07 :    64808 /    65128.0   ratio 0.995
+    delta=1e-08 :     6684 /     6512.8   ratio 1.026
+    delta=1e-09 :      656 /      651.3   ratio 1.007
+    delta=1e-10 :       54 /       65.1   ratio 0.829
+  closest 8, recomputed with 60 digits (gap must be nonzero):
+    t=103.389413175565  gap=1.2204e-12   alpha: d=10 z=(89,7) m=18 ; beta: d=7 z=(-40,93) n=26
+    t=-103.389413175565  gap=1.2204e-12   alpha: d=10 z=(-89,7) m=-18 ; beta: d=7 z=(-53,93) n=-26
+    t=-60.9876102136447  gap=1.33098e-11   alpha: d=1 z=(61,108) m=-11 ; beta: d=23 z=(7,15) n=-16
+    t=60.9876102136447  gap=1.33098e-11   alpha: d=1 z=(-61,108) m=11 ; beta: d=23 z=(-22,15) n=16
+    t=-179.543475847016  gap=1.64307e-11   alpha: d=1 z=(-37,106) m=-31 ; beta: d=15 z=(123,2) n=-46
+    t=179.543475847016  gap=1.64307e-11   alpha: d=1 z=(37,106) m=31 ; beta: d=15 z=(-125,2) n=46
+    t=-107.920425068473  gap=1.87024e-11   alpha: d=1 z=(30,13) m=-19 ; beta: d=1 z=(33,68) n=-28
+    t=107.920425068473  gap=1.87024e-11   alpha: d=1 z=(-30,13) m=19 ; beta: d=1 z=(-33,68) n=28
+  expected smallest gap if random: about 1.54e-12
+collide exit 0
