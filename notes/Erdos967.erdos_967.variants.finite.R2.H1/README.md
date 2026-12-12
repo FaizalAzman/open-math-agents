@@ -51,4 +51,17 @@ Let `algSet p q` be the set of real `t` with `p^(it)` and `q^(it)` both algebrai
    curves) are weaker than this.
 7. The simplest sub-case, `p^(it)` a root of unity, is equivalent to: `e^(2πi · log q / log p)` is
    transcendental. No source for this was found.
-8. Numeric search (PSLQ) for a low-degree counterexample: see `pslq_results.txt` if present.
+8. Hecke characters: `n ↦ n^(it)` is part of the Hecke character `|·|^(it)` of `ℚ`. Waldschmidt's
+   theorem on Hecke characters with algebraic values needs algebraic values at many primes; with
+   two primes it is this step again. No small-rank version was found.
+
+## Numeric searches (evidence only)
+
+* `collide.py`, `collide_results.txt`: candidates `z / conj z` with `z` a primitive integer of norm
+  at most 20000 in twelve imaginary quadratic fields (134821 numbers). No `t` with
+  `0 < |t| ≤ 200` has `p^(it)` and `q^(it)` both in this family, for `(p, q) = (2,3), (2,5), (3,5)`.
+  The counts of near coincidences agree with the prediction for independent uniform values
+  (ratios 0.96 to 1.04 down to gaps of `1e-9`).
+* `simplest.py`, `simplest_results.txt`: for ten ordered pairs of primes, PSLQ with 300 digits finds
+  no integer polynomial of degree at most 16 and coefficients at most `10^6` vanishing at
+  `cos (2π · log q / log p)`.
